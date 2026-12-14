@@ -78,7 +78,7 @@
     show(seq[seqPos]);
   }
   function startAuto(){
-    if (reduce || paused || auto) return;
+    if (reduce || paused || auto || window.__stageReveal) return;
     auto = setInterval(step, 1500);
   }
   function stopAuto(){ if (auto){ clearInterval(auto); auto = null; } }
@@ -98,6 +98,9 @@
       }, {threshold:0.3});
       vo.observe(stage);
     } else { startAuto(); }
+
+    // start auto-rotate once the particle-dissolve reveal finishes
+    document.addEventListener('stageRevealDone', function(){ startAuto(); });
 
     // dots
     dots.forEach(function(d){
