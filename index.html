@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LIMITLESS — Denim Forever</title>
+<meta name="description" content="LIMITLESS — wide-leg jeans in bleached black denim. Lace hem, signature embroidery, monogram. More than denim.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+
+<!-- ===== INTRO ===== -->
+<div class="intro" id="intro">
+  <div class="intro__inner">
+    <svg class="intro__swan" viewBox="0 0 120 100" aria-hidden="true">
+      <use href="#swan"/>
+    </svg>
+    <div class="intro__word" aria-hidden="true">LIMITLESS</div>
+    <div class="intro__tag">DENIM&nbsp;&nbsp;FOREVER</div>
+  </div>
+  <div class="intro__bar"><span></span></div>
+</div>
+
+<!-- ===== SWAN SYMBOL ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="swan" viewBox="0 0 120 100">
+    <!-- wing / body (smooth crescent) -->
+    <path fill="currentColor" d="M9 80
+      C 28 61, 66 57, 95 66
+      C 97 68, 96 71, 92 73
+      C 64 86, 30 89, 11 82
+      C 9 81.4, 8 80.8, 9 80 Z"/>
+    <!-- feather lines -->
+    <path fill="none" stroke="#0a0a0b" stroke-width="1.5" stroke-linecap="round" opacity=".5"
+      d="M26 76 C 44 69, 66 67, 84 70"/>
+    <path fill="none" stroke="#0a0a0b" stroke-width="1.3" stroke-linecap="round" opacity=".4"
+      d="M34 80 C 50 75, 68 74, 82 76"/>
+    <!-- neck -->
+    <path fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"
+      d="M50 76 C 35 61, 38 39, 57 30 C 67 25, 79 28, 84 37"/>
+    <!-- head -->
+    <circle fill="currentColor" cx="85" cy="35" r="4.3"/>
+    <!-- beak -->
+    <path fill="currentColor" d="M88 33 L98 35.5 L88 38 Z"/>
+  </symbol>
+  <!-- line swan for background animation (outline, to self-draw) -->
+  <symbol id="swan-line" viewBox="0 0 120 100">
+    <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+      d="M9 80 C 28 61, 66 57, 95 66 C 97 68, 96 71, 92 73 C 64 86, 30 89, 11 82 C 9 81.4, 8 80.8, 9 80 Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+      d="M26 76 C 44 69, 66 67, 84 70"/>
+    <path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+      d="M50 76 C 35 61, 38 39, 57 30 C 67 25, 79 28, 84 37"/>
+    <circle fill="currentColor" cx="85" cy="35" r="3.4"/>
+    <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M88 35 L97 36"/>
+  </symbol>
+</svg>
+
+<!-- ===== HEADER ===== -->
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top" aria-label="LIMITLESS">
+    <svg class="nav__swan" viewBox="0 0 120 100" aria-hidden="true"><use href="#swan"/></svg>
+    <span>LIMITLESS</span>
+  </a>
+  <nav class="nav__links">
+    <a href="#viewer">Product</a>
+    <a href="#details">Details</a>
+    <a href="#buy">Buy</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <video class="hero__video" id="heroVideo" muted playsinline loop autoplay poster="assets/swan.webp" preload="auto" aria-hidden="true" width="1920" height="1080">
+    <source src="assets/swan.mp4" type="video/mp4">
+  </video>
+  <div class="hero__scrim" aria-hidden="true"></div>
+  <div class="hero__content">
+    <h1 class="hero__word" aria-label="LIMITLESS">
+      <span>L</span><span>I</span><span>M</span><span>I</span><span>T</span><span>L</span><span>E</span><span>S</span><span>S</span>
+    </h1>
+    <p class="hero__tag reveal">DENIM&nbsp;&nbsp;FOREVER</p>
+  </div>
+  <a class="hero__scroll" href="#manifesto" aria-label="Scroll down">
+    <span>SCROLL</span>
+    <i></i>
+  </a>
+</section>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>LIMITLESS — DENIM FOREVER — LIMITLESS — DENIM FOREVER — LIMITLESS — DENIM FOREVER — </span>
+    <span>LIMITLESS — DENIM FOREVER — LIMITLESS — DENIM FOREVER — LIMITLESS — DENIM FOREVER — </span>
+  </div>
+</div>
+
+<!-- ===== MANIFESTO ===== -->
+<section class="manifesto" id="manifesto">
+  <p class="manifesto__kicker reveal">MORE&nbsp;THAN&nbsp;DENIM</p>
+  <h2 class="manifesto__text reveal">
+    One silhouette.<br>Perfected<br>without&nbsp;limit.
+  </h2>
+  <ul class="manifesto__list reveal">
+    <li>STYLE</li>
+    <li>QUALITY</li>
+    <li>LIMITLESS</li>
+  </ul>
+</section>
+
+<!-- ===== PRODUCT VIEWER / ANIMATION ===== -->
+<section class="viewer" id="viewer">
+  <div class="viewer__head">
+    <p class="eyebrow reveal">THE&nbsp;PRODUCT</p>
+    <h2 class="reveal">The&nbsp;Wide-Leg<br><em>Limitless</em></h2>
+  </div>
+
+  <div class="stage reveal" id="stage">
+    <div class="stage__ring" aria-hidden="true"></div>
+    <div class="stage__frames" id="frames" role="img" aria-label="Limitless jeans, 360-degree view">
+      <img src="assets/front.jpg" alt="" data-i="0" class="is-active">
+      <img src="assets/side.jpg"  alt="" data-i="1">
+      <img src="assets/back.jpg"  alt="" data-i="2">
+    </div>
+    <div class="stage__hint" id="hint">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M3 12l5-5M3 12l5 5M21 12l-5-5M21 12l-5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+      <span>drag to rotate</span>
+    </div>
+    <button class="zoombtn" id="zoom" aria-label="Zoom photo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 8v6M8 11h6M20 20l-4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    </button>
+  </div>
+
+  <div class="viewer__controls reveal">
+    <button class="vbtn" id="prev" aria-label="Previous view">&larr;</button>
+    <div class="dots" id="dots">
+      <button class="dot is-on" data-i="0" style="background-image:url(assets/front.jpg)" aria-label="Front view"></button>
+      <button class="dot" data-i="1" style="background-image:url(assets/side.jpg)" aria-label="Side view"></button>
+      <button class="dot" data-i="2" style="background-image:url(assets/back.jpg)" aria-label="Back view"></button>
+    </div>
+    <button class="vbtn" id="next" aria-label="Next view">&rarr;</button>
+  </div>
+  <p class="viewer__angle reveal"><span id="angleName">Front</span></p>
+</section>
+
+<!-- ===== DESCRIPTION / BUY ===== -->
+<section class="buy" id="buy">
+  <div class="buy__media reveal" data-zoom="assets/script.jpg" tabindex="0">
+    <img src="assets/script.jpg" alt="Signature Limitless embroidery down the side seam">
+  </div>
+  <div class="buy__info">
+    <p class="eyebrow reveal">LIMITLESS&nbsp;·&nbsp;FW26</p>
+    <h2 class="buy__title reveal">Denim that<br>never&nbsp;ends</h2>
+    <p class="buy__lead reveal">Bleached black denim, a wide flared cut and a lace hem. The signature “Limitless” embroidery down the side seam and a monogram on the pocket — quiet luxury in every detail.</p>
+
+    <ul class="specs reveal">
+      <li><span>Denim</span><b>Bleached black, 12&nbsp;oz</b></li>
+      <li><span>Cut</span><b>Wide, high waist</b></li>
+      <li><span>Finish</span><b>Lace hem</b></li>
+      <li><span>Details</span><b>Embroidery · “L” monogram</b></li>
+      <li><span>Material</span><b>100% cotton</b></li>
+      <li><span>Sizes</span><b>XS — XL</b></li>
+    </ul>
+
+    <div class="price reveal">
+      <span class="price__val">$189</span>
+      <span class="price__note">free shipping</span>
+    </div>
+
+    <div class="cart reveal">
+      <div class="sizes" id="sizes" role="group" aria-label="Select size">
+        <button class="size" data-s="XS">XS</button>
+        <button class="size is-on" data-s="S">S</button>
+        <button class="size" data-s="M">M</button>
+        <button class="size" data-s="L">L</button>
+        <button class="size" data-s="XL">XL</button>
+      </div>
+      <button class="addcart" id="addcart">
+        <span class="addcart__t">ADD&nbsp;TO&nbsp;CART</span>
+        <span class="addcart__t addcart__t--done">ADDED&nbsp;✓</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DETAILS GRID ===== -->
+<section class="details" id="details">
+  <p class="eyebrow reveal center">IN&nbsp;DETAIL</p>
+  <div class="details__grid">
+    <figure class="reveal" data-zoom="assets/waist.jpg" tabindex="0"><img src="assets/waist.jpg" alt="Fit and waistband"><figcaption>01 — Fit</figcaption></figure>
+    <figure class="reveal" data-zoom="assets/script.jpg" tabindex="0"><img src="assets/script.jpg" alt="Limitless embroidery"><figcaption>02 — Embroidery</figcaption></figure>
+    <figure class="reveal" data-zoom="assets/pocket.jpg" tabindex="0"><img src="assets/pocket.jpg" alt="L monogram on the pocket"><figcaption>03 — Monogram</figcaption></figure>
+    <figure class="reveal" data-zoom="assets/hem.jpg" tabindex="0"><img src="assets/hem.jpg" alt="Lace hem"><figcaption>04 — Lace</figcaption></figure>
+  </div>
+</section>
+
+<!-- ===== LOOKBOOK ===== -->
+<section class="look" id="look">
+  <div class="look__head">
+    <p class="eyebrow reveal">THE&nbsp;CAMPAIGN</p>
+    <h2 class="reveal">A&nbsp;mood,<br>not&nbsp;just&nbsp;a&nbsp;garment</h2>
+  </div>
+  <div class="look__grid">
+    <figure class="look__a reveal" data-zoom="assets/lb-swan.jpg" tabindex="0"><img src="assets/lb-swan.jpg" alt="Swan on still water"></figure>
+    <figure class="look__b reveal" data-zoom="assets/lb-tulle.jpg" tabindex="0"><img src="assets/lb-tulle.jpg" alt="Flowing tulle"></figure>
+    <figure class="look__c reveal" data-zoom="assets/lb-shadow.jpg" tabindex="0"><img src="assets/lb-shadow.jpg" alt="Swan shadow on a wall"></figure>
+    <figure class="look__d reveal" data-zoom="assets/lb-denim.jpg" tabindex="0"><img src="assets/lb-denim.jpg" alt="Black denim folds"></figure>
+    <figure class="look__e reveal" data-zoom="assets/lb-column.jpg" tabindex="0"><img src="assets/lb-column.jpg" alt="Light on concrete"></figure>
+    <figure class="look__f reveal" data-zoom="assets/lb-ripple.jpg" tabindex="0"><img src="assets/lb-ripple.jpg" alt="Water ripples"></figure>
+  </div>
+</section>
+
+<!-- ===== SERVICE ===== -->
+<section class="service" id="service">
+  <div class="service__item reveal">
+    <span class="service__n">01</span>
+    <h3>Shipping</h3>
+    <p>Complimentary worldwide delivery in 3–6 days, in signature packaging.</p>
+  </div>
+  <div class="service__item reveal">
+    <span class="service__n">02</span>
+    <h3>Returns</h3>
+    <p>30 days to change your mind. Free returns and exchanges, no questions asked.</p>
+  </div>
+  <div class="service__item reveal">
+    <span class="service__n">03</span>
+    <h3>Care</h3>
+    <p>Wash cold inside out, hang to dry. The lace and embroidery stay as new.</p>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq" id="faq">
+  <p class="eyebrow reveal center">QUESTIONS</p>
+  <div class="faq__list reveal">
+    <details class="faq__item">
+      <summary>How do the Limitless jeans fit?<i></i></summary>
+      <p>High waist with a wide, flared leg. They run true to size — if you are between sizes, size down for a cleaner line.</p>
+    </details>
+    <details class="faq__item">
+      <summary>What is the fabric?<i></i></summary>
+      <p>100% cotton bleached black denim, 12 oz. Sturdy yet soft, it keeps its shape and fades beautifully over time.</p>
+    </details>
+    <details class="faq__item">
+      <summary>Is the lace hem durable?<i></i></summary>
+      <p>Yes. The lace trim and side-seam embroidery are stitched to withstand regular wear and cold machine washing.</p>
+    </details>
+    <details class="faq__item">
+      <summary>Which sizes are available?<i></i></summary>
+      <p>XS through XL. Need help choosing? Reach us at care@limitless-denim.com and we will guide you.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ===== EDITORIAL CLOSE ===== -->
+<section class="closing" id="closing">
+  <div class="closing__swanbg" aria-hidden="true">
+    <div class="glide glide--slow">
+      <svg class="swanbg__fig" viewBox="0 0 120 100"><use href="#swan"/></svg>
+    </div>
+  </div>
+  <svg class="closing__swan reveal" viewBox="0 0 120 100" aria-hidden="true"><use href="#swan"/></svg>
+  <h2 class="closing__word reveal">LIMITLESS</h2>
+  <p class="closing__tag reveal">DENIM&nbsp;&nbsp;FOREVER</p>
+  <a class="closing__cta reveal" href="#buy">Choose your size</a>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__row">
+    <span>LIMITLESS</span>
+    <span>DENIM FOREVER</span>
+    <span>© 2026</span>
+  </div>
+</footer>
+
+<!-- ===== LIGHTBOX ===== -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox__close" id="lbClose" aria-label="Close">&times;</button>
+  <img src="" alt="" id="lbImg">
+</div>
+
+<script src="js/main.js?v=3"></script>
+</body>
+</html>
