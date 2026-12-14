@@ -30,6 +30,19 @@ body{
   overflow-x:hidden;
 }
 img{display:block;max-width:100%}
+
+/* animated dither background — sits behind all content;
+   the hero's opaque video covers it, so it shows only on inner sections */
+#asciiBg{
+  position:fixed;inset:0;z-index:-1;
+  width:100vw;height:100vh;display:block;pointer-events:none;
+  opacity:.58;
+}
+/* keep text legible over the dither */
+.manifesto,.viewer__head,.buy__info,.details .eyebrow,.look__head,
+.service,.faq,.closing,.foot{
+  text-shadow:0 1px 14px rgba(5,5,7,.78);
+}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit;cursor:pointer;background:none;border:none;color:inherit}
 em{font-style:italic}
@@ -396,25 +409,30 @@ em{font-style:italic}
 [data-zoom]{cursor:zoom-in}
 .stage{
   box-shadow:
-    0 0 0 1px rgba(226,232,240,.10),
-    0 0 50px -6px rgba(208,218,235,.42),
-    0 0 120px -22px rgba(190,202,224,.26),
+    0 0 0 1px rgba(230,236,244,.14),
+    0 0 72px -4px rgba(216,226,242,.6),
+    0 0 180px -14px rgba(200,212,234,.42),
     0 50px 120px -40px rgba(0,0,0,.9),
     inset 0 0 120px rgba(0,0,0,.18);
 }
 .buy__media,.details figure,.look figure{
   box-shadow:
-    0 0 0 1px rgba(226,232,240,.09),
-    0 0 40px -6px rgba(206,216,234,.34),
-    0 0 100px -20px rgba(186,198,220,.20);
+    0 0 0 1px rgba(230,236,244,.12),
+    0 0 58px -4px rgba(214,224,240,.5),
+    0 0 155px -14px rgba(196,208,230,.34);
   transition:box-shadow .6s var(--ease),transform 1.1s var(--ease);
 }
 .buy__media:hover,.details figure:hover,.look figure:hover{
   box-shadow:
-    0 0 0 1px rgba(232,238,246,.16),
-    0 0 54px -4px rgba(214,224,240,.5),
-    0 0 130px -16px rgba(196,208,230,.3);
+    0 0 0 1px rgba(236,242,250,.2),
+    0 0 76px -2px rgba(220,230,246,.68),
+    0 0 190px -10px rgba(204,216,236,.44);
 }
+
+/* particle-assemble reveal */
+.preveal{position:relative}
+.preveal img{opacity:0}
+.pr-canvas{position:absolute;inset:0;z-index:4;pointer-events:none;border-radius:inherit}
 
 /* ---------- water ripple rings ---------- */
 .hero__water{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
@@ -505,7 +523,7 @@ em{font-style:italic}
 .lightbox.on{opacity:1;visibility:visible}
 .lightbox img{
   max-width:min(92vw,720px);max-height:88vh;object-fit:contain;border-radius:2px;
-  box-shadow:0 0 70px -6px rgba(210,220,238,.42);
+  box-shadow:0 0 100px -4px rgba(216,226,244,.58);
   transform:scale(.95);transition:transform .45s var(--ease);
 }
 .lightbox.on img{transform:scale(1)}

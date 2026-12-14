@@ -8,9 +8,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=3">
+<link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
+
+<!-- ===== DITHER BACKGROUND (behind everything except the hero) ===== -->
+<canvas id="asciiBg" aria-hidden="true"></canvas>
 
 <!-- ===== INTRO ===== -->
 <div class="intro" id="intro">
@@ -150,7 +153,7 @@
 
 <!-- ===== DESCRIPTION / BUY ===== -->
 <section class="buy" id="buy">
-  <div class="buy__media reveal" data-zoom="assets/script.jpg" tabindex="0">
+  <div class="buy__media preveal" data-zoom="assets/script.jpg" tabindex="0">
     <img src="assets/script.jpg" alt="Signature Limitless embroidery down the side seam">
   </div>
   <div class="buy__info">
@@ -192,10 +195,10 @@
 <section class="details" id="details">
   <p class="eyebrow reveal center">IN&nbsp;DETAIL</p>
   <div class="details__grid">
-    <figure class="reveal" data-zoom="assets/waist.jpg" tabindex="0"><img src="assets/waist.jpg" alt="Fit and waistband"><figcaption>01 — Fit</figcaption></figure>
-    <figure class="reveal" data-zoom="assets/script.jpg" tabindex="0"><img src="assets/script.jpg" alt="Limitless embroidery"><figcaption>02 — Embroidery</figcaption></figure>
-    <figure class="reveal" data-zoom="assets/pocket.jpg" tabindex="0"><img src="assets/pocket.jpg" alt="L monogram on the pocket"><figcaption>03 — Monogram</figcaption></figure>
-    <figure class="reveal" data-zoom="assets/hem.jpg" tabindex="0"><img src="assets/hem.jpg" alt="Lace hem"><figcaption>04 — Lace</figcaption></figure>
+    <figure class="preveal" data-zoom="assets/waist.jpg" tabindex="0"><img src="assets/waist.jpg" alt="Fit and waistband"><figcaption>01 — Fit</figcaption></figure>
+    <figure class="preveal" data-zoom="assets/script.jpg" tabindex="0"><img src="assets/script.jpg" alt="Limitless embroidery"><figcaption>02 — Embroidery</figcaption></figure>
+    <figure class="preveal" data-zoom="assets/pocket.jpg" tabindex="0"><img src="assets/pocket.jpg" alt="L monogram on the pocket"><figcaption>03 — Monogram</figcaption></figure>
+    <figure class="preveal" data-zoom="assets/hem.jpg" tabindex="0"><img src="assets/hem.jpg" alt="Lace hem"><figcaption>04 — Lace</figcaption></figure>
   </div>
 </section>
 
@@ -206,12 +209,12 @@
     <h2 class="reveal">A&nbsp;mood,<br>not&nbsp;just&nbsp;a&nbsp;garment</h2>
   </div>
   <div class="look__grid">
-    <figure class="look__a reveal" data-zoom="assets/lb-swan.jpg" tabindex="0"><img src="assets/lb-swan.jpg" alt="Swan on still water"></figure>
-    <figure class="look__b reveal" data-zoom="assets/lb-tulle.jpg" tabindex="0"><img src="assets/lb-tulle.jpg" alt="Flowing tulle"></figure>
-    <figure class="look__c reveal" data-zoom="assets/lb-shadow.jpg" tabindex="0"><img src="assets/lb-shadow.jpg" alt="Swan shadow on a wall"></figure>
-    <figure class="look__d reveal" data-zoom="assets/lb-denim.jpg" tabindex="0"><img src="assets/lb-denim.jpg" alt="Black denim folds"></figure>
-    <figure class="look__e reveal" data-zoom="assets/lb-column.jpg" tabindex="0"><img src="assets/lb-column.jpg" alt="Light on concrete"></figure>
-    <figure class="look__f reveal" data-zoom="assets/lb-ripple.jpg" tabindex="0"><img src="assets/lb-ripple.jpg" alt="Water ripples"></figure>
+    <figure class="look__a preveal" data-zoom="assets/lb-swan.jpg" tabindex="0"><img src="assets/lb-swan.jpg" alt="Swan on still water"></figure>
+    <figure class="look__b preveal" data-zoom="assets/lb-tulle.jpg" tabindex="0"><img src="assets/lb-tulle.jpg" alt="Flowing tulle"></figure>
+    <figure class="look__c preveal" data-zoom="assets/lb-shadow.jpg" tabindex="0"><img src="assets/lb-shadow.jpg" alt="Swan shadow on a wall"></figure>
+    <figure class="look__d preveal" data-zoom="assets/lb-denim.jpg" tabindex="0"><img src="assets/lb-denim.jpg" alt="Black denim folds"></figure>
+    <figure class="look__e preveal" data-zoom="assets/lb-column.jpg" tabindex="0"><img src="assets/lb-column.jpg" alt="Light on concrete"></figure>
+    <figure class="look__f preveal" data-zoom="assets/lb-ripple.jpg" tabindex="0"><img src="assets/lb-ripple.jpg" alt="Water ripples"></figure>
   </div>
 </section>
 
@@ -286,6 +289,8 @@
   <img src="" alt="" id="lbImg">
 </div>
 
+<script src="js/ascii-bg.js?v=1"></script>
+<script src="js/particle-reveal.js?v=1"></script>
 <script src="js/main.js?v=3"></script>
 </body>
 </html>
